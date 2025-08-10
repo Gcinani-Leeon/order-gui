@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="viewItem.css" />
+  <title>Bootlegger - View Item</title>
+</head>
+<body>
+  <header>
+    <div>menu</div>
+    <a href="index.html" id="logo">Bootlegger</a>
+    <nav id="top-left-nav">
+      <a href="#">se</a>
+      <a href="#">ca</a>
+      <a href="#">pr</a>
+    </nav>
+  </header>
+
+  <section>
+    <!-- Item View -->
+    <div class="item-cart" id="item">
+      <div class="title">Item Name</div>
+      <div id="product">
+        <div id="prod-image">
+          <img id="act-img" src="coffee-bag.webp" alt="item image" />
+        </div>
+      </div>
+
+      <div id="add-to-cart">
+        <div id="add">
+          <button onclick="decreaseQty()">-</button>
+          <div id="qty">1</div>
+          <button onclick="increaseQty()">+</button>
+        </div>
+
+        <!-- not done -->
+        <div id="proceed-to-cart" onclick="add()">add to cart</div>
+      </div>
+    </div>
+
+    <!-- Cart View -->
+    <div class="item-cart" id="cart">
+      <div class="title">Your Cart</div>
+      <div id="orders">
+        <div class="each-item">
+          <div class="order-info">
+            <img class="order-img" src="coffee-bag.webp" alt="item" />
+            <div>
+              <div class="item-decr">Item 1</div>
+              <div class="item-price">R123</div>
+            </div>
+          </div>
+          <div class="cancel-item" onclick="removeItem(this)">X</div>
+        </div>
+
+      <div id="checkout">
+        <a href="#">Checkout</a>
+      </div>
+    </div>
+  </section>
+
+  <footer></footer>
+
+  <script src="viewItem.js">
+    
+  </script>
+</body>
+</html>
